@@ -39,7 +39,7 @@ class Song:
 
     @classmethod
     def add_to_artists_count(cls, artist):
-         if artist in cls.artist_count:       
-            cls.artist_count[artist] += 1 
-         else:  
-            cls.artist_count[artist] = 1   
+        if artist in cls.artist_count:       
+            cls.artist_count[artist] += 1    
+        else:
+            cls.artist_count[artist] = 1     
